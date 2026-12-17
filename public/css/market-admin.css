@@ -2,3 +2,13 @@
 header>div{min-width:0;flex:1}header h1{overflow-wrap:anywhere;line-height:1.3}header #notifications,header .avatar,#open-nav{flex-shrink:0}#notification-count:not(:empty){display:inline-block;background:#2855f5;border-radius:12px;padding:1px 5px;font-size:10px;margin-left:2px}@media(max-width:400px){header{gap:9px;padding:15px 12px}header h1{font-size:19px}header p{font-size:12px}.avatar{width:31px;height:31px}header #notifications{padding:7px}}
 /* v3: contrast and transparent official branding, keeping the dashboard layout. */
 body{color:#f1f5fc}header h1,h2{color:#fff}header p,.stat span,.activity p,.admin-foot small,td small,.empty{color:#bbc8dc}.activity time,th{color:#b3c2d9}.stat b{color:#a6caff}.stat .icon,.activity .bubble{color:#88b3ff}.badge{background:#172e50;color:#d3e5ff}.badge.approved,.badge.verified,.badge.resolved{background:#133b31;color:#b3f2d6}.badge.suspended,.badge.rejected,.badge.removed{background:#421d2b;color:#ffd2dd}input,select,textarea{border-color:#50627d;color:#fff}input::placeholder,textarea::placeholder{color:#b4c1d4;opacity:1}.brand img{object-fit:contain;background:transparent;border-radius:0}.notice{color:#c9d6ea}.error,.danger{color:#ffd0d8}button:focus-visible,a:focus-visible{outline:3px solid #c2dbff;outline-offset:3px}nav button{min-height:45px}
+/* Separate admin table action buttons for easier clicking. */
+.table-wrap td button {
+  margin-block: 4px;
+  margin-inline-end: 12px;
+  min-height: 40px;
+}
+
+.table-wrap .actions {
+  gap: 12px;
+}

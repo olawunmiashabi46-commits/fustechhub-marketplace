@@ -128,3 +128,4 @@ npx wrangler pages functions build functions --outdir .wrangler/function-build
 ```
 
 Deploy **frontend and backend together** from this project root using Pages Git integration or `npm run deploy`. Static-only hosts cannot run these Cloudflare Functions/D1 APIs. The browser always calls same-origin `/api/...` routes. Do not upload only `public/` to an unrelated static host and expect authentication or data persistence. Use separate Cloudflare preview and production D1 databases. See `docs/RELEASE-V4.md` for the optional isolated in-memory demo, which is not the production deployment server.
+Deployment configuration: Cloudflare Pages with the FUSTECHHub D1 database.

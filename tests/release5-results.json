@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "responsiveRouteChecks": 60,
+  "checks": [
+    "homepage image fully within hero and separate from text",
+    "Explore grouped sections",
+    "Explore product and seller search",
+    "category filtering",
+    "seller store navigation",
+    "no document overflow or broken loaded images",
+    "no uncaught JS errors"
+  ]
+}

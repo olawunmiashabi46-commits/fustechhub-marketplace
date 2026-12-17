@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": [
+    "mobile menus close",
+    "Campusly name flow",
+    "catalogue filters combine",
+    "product details",
+    "seller store",
+    "cart",
+    "private saved lists",
+    "same-page navigation",
+    "profile edits",
+    "private notification reads",
+    "browser Back",
+    "48 responsive route/width checks",
+    "no broken images",
+    "no JS errors or missing local resources"
+  ],
+  "mode": "Disposable SQLite preview with explicitly labelled test listings; no production operations."
+}

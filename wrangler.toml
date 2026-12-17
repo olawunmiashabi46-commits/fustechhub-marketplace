@@ -1,0 +1,9 @@
+name = "fustechhub-marketplace"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "public"
+# Create a NEW D1 database, then add the binding printed by Wrangler:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "fustechhub-marketplace-db"
+# database_id = "use-the-actual-id-from-your-new-database"
+# migrations_dir = "migrations"

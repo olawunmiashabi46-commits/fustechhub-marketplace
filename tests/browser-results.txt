@@ -1,0 +1,1 @@
+PASS browser integration checks with empty database and local-only test account. Live external services not tested.

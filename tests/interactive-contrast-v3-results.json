@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Mobile full menu",
+    "violations": []
+  },
+  {
+    "name": "Mobile More dialog",
+    "violations": []
+  },
+  {
+    "name": "Buyer login dialog",
+    "violations": []
+  },
+  {
+    "name": "Buyer registration dialog",
+    "violations": []
+  },
+  {
+    "name": "Seller registration form",
+    "violations": []
+  },
+  {
+    "name": "Authenticated admin overview",
+    "violations": []
+  },
+  {
+    "name": "Admin sidebar drawer",
+    "violations": []
+  },
+  {
+    "name": "Admin pickup form popup",
+    "violations": []
+  },
+  {
+    "name": "Preserved commerce admin",
+    "violations": []
+  }
+]

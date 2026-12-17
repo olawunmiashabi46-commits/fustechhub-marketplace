@@ -1,0 +1,17 @@
+{
+  "name": "FUSTECHHub",
+  "short_name": "FUSTECHHub",
+  "description": "FUSTECHHub \u2013 Your Campus. Your Sellers. One Student Marketplace.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D192B",
+  "theme_color": "#2855F5",
+  "icons": [
+    {
+      "src": "/assets/fustechhub-logo.png",
+      "sizes": "834x836",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

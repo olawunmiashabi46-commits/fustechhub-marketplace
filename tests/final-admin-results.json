@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "routeWidthChecks": 48,
+  "checks": [
+    "authentication required",
+    "all admin sections",
+    "mobile drawer closes",
+    "browser Back",
+    "category creation",
+    "notification section",
+    "preserved commerce tools",
+    "logout"
+  ],
+  "note": "Disposable demo DB only. Not a production security audit."
+}

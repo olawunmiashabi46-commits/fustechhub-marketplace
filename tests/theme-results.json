@@ -1,0 +1,72 @@
+[
+  {
+    "width": 390,
+    "route": "/",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/#/shop",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/#/about",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/#/cart",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/marketplace.html",
+    "body": "rgb(13, 25, 43)",
+    "shell": null,
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/#/shop",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/#/about",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/#/cart",
+    "body": "rgb(13, 25, 43)",
+    "shell": "rgb(13, 25, 43)",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/marketplace.html",
+    "body": "rgb(13, 25, 43)",
+    "shell": null,
+    "overflow": false
+  }
+]

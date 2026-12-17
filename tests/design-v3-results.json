@@ -1,0 +1,286 @@
+{
+  "checks": [
+    {
+      "width": 320,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/marketplace.html",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/#/shop",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/#/categories",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/#/about",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/vendor/",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/buyer-terms.html",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/admin/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/marketplace.html",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/#/shop",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/#/categories",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/#/about",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/vendor/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/buyer-terms.html",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/admin/",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/marketplace.html",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/#/shop",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/#/categories",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/#/about",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/vendor/",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/buyer-terms.html",
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "route": "/admin/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/marketplace.html",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/#/shop",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/#/categories",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/#/about",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/vendor/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/buyer-terms.html",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/admin/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/marketplace.html",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/#/shop",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/#/categories",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/#/about",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/vendor/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/buyer-terms.html",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/admin/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/marketplace.html",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/#/shop",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/#/categories",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/#/about",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/vendor/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/buyer-terms.html",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/admin/",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/marketplace.html",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/#/shop",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/#/categories",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/#/about",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/vendor/",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/buyer-terms.html",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/admin/",
+      "overflow": false
+    }
+  ],
+  "jsErrors": [],
+  "note": "Chromium responsive simulation, not physical Android/iPhone testing."
+}

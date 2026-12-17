@@ -1,0 +1,34 @@
+[
+  {
+    "route": "/",
+    "violations": []
+  },
+  {
+    "route": "/#/shop",
+    "violations": []
+  },
+  {
+    "route": "/#/about",
+    "violations": []
+  },
+  {
+    "route": "/marketplace.html",
+    "violations": []
+  },
+  {
+    "route": "/vendor/",
+    "violations": []
+  },
+  {
+    "route": "/buyer-terms.html",
+    "violations": []
+  },
+  {
+    "route": "/vendor-terms.html",
+    "violations": []
+  },
+  {
+    "route": "/admin/",
+    "violations": []
+  }
+]

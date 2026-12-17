@@ -1,0 +1,34 @@
+[
+  {
+    "width": 320,
+    "splash": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "hero": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "name": "FUSTECHHub",
+    "logo": "/assets/fustechhub-logo.png",
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "splash": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "hero": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "name": "FUSTECHHub",
+    "logo": "/assets/fustechhub-logo.png",
+    "overflow": false
+  },
+  {
+    "width": 768,
+    "splash": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "hero": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "name": "FUSTECHHub",
+    "logo": "/assets/fustechhub-logo.png",
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "splash": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "hero": "linear-gradient(125deg, rgb(13, 25, 43), rgb(18, 60, 186))",
+    "name": "FUSTECHHub",
+    "logo": "/assets/fustechhub-logo.png",
+    "overflow": false
+  }
+]

@@ -17,3 +17,8 @@ button,.btn{background:#295BFF;color:#fff;border:0;border-radius:8px;padding:12p
 .row{display:flex;justify-content:space-between;align-items:center}
 .buybar{position:sticky;bottom:54px;display:flex;justify-content:space-between;align-items:center;background:#fff;border-top:1px solid #ddd;padding:10px}
 @media(min-width:768px){.buybar{bottom:0}}
+/* phone sizing */
+html{-webkit-text-size-adjust:100%}body{overflow-x:hidden;overflow-wrap:anywhere}img{max-width:100%;height:auto}
+.detail{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}.detail img{max-height:420px;object-fit:contain;margin-bottom:8px}
+input,select,textarea{font-size:16px;max-width:100%}textarea{width:100%;padding:12px;border:1px solid #c4c6cf;border-radius:8px}h1{font-size:24px}header{flex-wrap:wrap;gap:8px}
+@media(max-width:420px){nav{font-size:12px;padding:14px 2px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}

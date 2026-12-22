@@ -68,7 +68,7 @@ export const intlPhone=p=>{const d=String(p||'').replace(/\D/g,''),n=d.startsWit
 // whole-word match of reserved terms inside any text (case-insensitive, punctuation ignored)
 export const reservedHits=(text,terms)=>{const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim(),t=' '+norm(text)+' ';return terms.filter(w=>norm(w)&&t.includes(' '+norm(w)+' '))};
 // ---- marketplace fee & order count constants (Vendor Terms v1: 6 orders -> ₦5,000 due within 7 calendar days) ----
-export const FEE_AMOUNT=5000,FEE_THRESHOLD=6,FEE_WINDOW_MS=7*86400*1000;
+export const FEE_AMOUNT=5000,FEE_THRESHOLD=Infinity,FEE_WINDOW_MS=7*86400*1000;
 export function vendorFeeInfo(v,verifiedCount,now=Date.now()){
   const cnt=Number(verifiedCount)||0;
   if(!v.founding)return{state:'standard',fee_amount:FEE_AMOUNT,threshold:FEE_THRESHOLD,verified_orders:cnt,overdue:false,due_at:null,paid_at:v.fee_paid_at||null};

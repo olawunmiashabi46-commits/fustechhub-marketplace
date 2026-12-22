@@ -1,0 +1,2 @@
+ALTER TABLE vendors ADD COLUMN vendor_type TEXT NOT NULL DEFAULT 'student';
+CREATE TABLE IF NOT EXISTS business_profiles(vendor_id INTEGER PRIMARY KEY,address TEXT NOT NULL,hours TEXT NOT NULL,notes TEXT NOT NULL DEFAULT '');

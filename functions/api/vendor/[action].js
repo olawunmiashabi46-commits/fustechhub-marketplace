@@ -1,9 +1,9 @@
 import{businessLocation}from'../../_locations.js';
 import{IDLE_MS,json,hashPw,checkPw,sha,rand,str,intlPhone,reservedHits,vendorOf,vendorStats,vendorFeeInfo,storeSlug,clientKey,checkRateLimit,recordAuthResult}from'../../_lib.js';
 import{sendSellerRegistrationReceivedEmail,sendSellerPasswordResetEmail,notifyAdmins}from'../../_email.js';
-const LIMIT=20,TERMS='v2-open-categories',ck=(v,age)=>`fustech_v=${v}; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=${age}`;
+const LIMIT=Infinity,TERMS='v2-open-categories',ck=(v,age)=>`fustech_v=${v}; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=${age}`;
 const pub=(v,stats,fee)=>({
-  id:v.id,business_name:v.business_name,store_slug:storeSlug(v.business_name,v.id),full_name:v.full_name,email:v.email,phone:v.phone,whatsapp:v.whatsapp,
+  vendor_type:v.vendor_type,logo_key:v.logo_key,description:v.description,delivery_note:v.delivery_note,store_state:v.store_state,store_city:v.store_city,verification_status:v.verification_status,id:v.id,business_name:v.business_name,store_slug:storeSlug(v.business_name,v.id),full_name:v.full_name,email:v.email,phone:v.phone,whatsapp:v.whatsapp,
   category_id:v.category_id,location:v.location,store_state:v.store_state||'',store_city:v.store_city||'',category:v.category,category_slug:v.category_slug,description:v.description,delivery_note:v.delivery_note||'',
   bank_name:v.bank_name,account_number:v.account_number,account_name:v.account_name,status:v.status,
   founding:v.founding,founding_no:v.founding_no,reason:v.reject_reason,
@@ -115,7 +115,11 @@ export async function onRequest(c){
     if(a==='profile'){
       const v=await vendorOf(c);if(!v)return json({error:'Please log in'},401);
       const loc=str(b.location,2,100,'Business location'),wa=intlPhone(b.whatsapp),phone=intlPhone(b.phone),dnote=str(b.delivery_note??'',0,240,'Delivery note');
-      const geo=businessLocation(b);
+      const geo=businessLocation(b),desc=b.description===undefined?v.description:str(b.description,20,600,'Store description');
+      let logo=v.logo_key;
+      if(b.logo_key&&b.logo_key!==logo){logo=String(b.logo_key);
+        if(!/^[a-f0-9-]{36}\.(jpg|png|webp)$/.test(logo)||!await env.DB.prepare('SELECT 1 x FROM images WHERE key=?').bind(logo).first()||await env.DB.prepare('SELECT 1 x FROM vendor_products WHERE image_key=? OR instr(gallery,?)>0 UNION SELECT 1 FROM products WHERE image_key=?').bind(logo,logo,logo).first())return json({error:'Upload the logo again'},400)}
+      await env.DB.prepare('UPDATE vendors SET description=?,logo_key=? WHERE id=?').bind(desc,logo,v.id).run();
       await env.DB.prepare('UPDATE vendors SET location=?,whatsapp=?,phone=?,delivery_note=?,store_state=?,store_city=? WHERE id=?').bind(loc,wa,phone,dnote,geo.state,geo.city,v.id).run();
       return json({ok:true});
     }

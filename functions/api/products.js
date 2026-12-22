@@ -5,7 +5,7 @@ export const onRequestGet=async({env})=>{
   const wumi=(await env.DB.prepare(PSQL+' ORDER BY p.id DESC').all()).results.map(p=>({...p,seller_type:'wumi',seller_name:'FUSTECHHub',seller_slug:'wumi',seller_state:settings.store_state||'',seller_city:settings.store_city||'',seller_location:[settings.store_city,settings.store_state].filter(Boolean).join(', ')}));
   let vprods=[];
   try{
-    const rows=(await env.DB.prepare(`SELECT vp.id,vp.vendor_id,vp.name,vp.description,vp.price,vp.quantity,vp.available,vp.image_key,vp.created_at,vp.featured,vp.featured_priority,
+    const rows=(await env.DB.prepare(`SELECT vp.id,vp.vendor_id,vp.name,vp.description,vp.price,vp.quantity,vp.available,vp.image_key,vp.created_at,vp.featured,vp.featured_priority,vp.kind,vp.details,vp.discount_price,vp.item_condition,vp.delivery,vp.pickup,vp.pickup_location,vp.gallery,v.vendor_type,v.logo_key,
       mc.name category,mc.slug category_slug,v.business_name seller_name,v.description seller_bio,v.location seller_location,v.store_state seller_state,v.store_city seller_city,v.delivery_note seller_delivery_note,
       v.verification_status,v.founding,v.founding_no,v.fee_due_at,v.fee_paid_at,
       (SELECT COUNT(*) FROM vendor_orders vo WHERE vo.vendor_id=v.id AND vo.status='done' AND vo.verification_status='verified' AND vo.verified_by IS NOT NULL) verified_cnt
@@ -22,7 +22,7 @@ export const onRequestGet=async({env})=>{
         seller_name:r.seller_name,seller_slug:storeSlug(r.seller_name,r.vendor_id),seller_bio:r.seller_bio||'',
         seller_state:r.seller_state,seller_city:r.seller_city,seller_location:[r.seller_city,r.seller_state].filter(Boolean).join(', ')||r.seller_location,seller_delivery_note:r.seller_delivery_note||'',
         seller_verified:r.verification_status==='verified',seller_founding:r.founding?Number(r.founding_no||1):0,
-        name:r.name,description:r.description,price:r.price,quantity:r.quantity,
+        seller_logo:r.logo_key,seller_kind:r.vendor_type,kind:r.kind,details:r.details,name:r.name,description:r.description,price:r.discount_price||r.price,was:r.discount_price?r.price:0,item_condition:r.item_condition,delivery:r.delivery,pickup:r.pickup,pickup_location:r.pickup_location,gallery:JSON.parse(r.gallery),quantity:r.quantity,
         category_id:'mc-'+r.category_slug,category:r.category,category_slug:r.category_slug,collection:({jewellery:'jewels','food-snacks':'bites'}[r.category_slug]||r.category_slug),
         image_key:r.image_key,status:isAvail?'available':'sold_out',temporarily_unavailable:overdue?1:0,
         featured:r.featured,is_new:0,best_seller:0,created_at:r.created_at

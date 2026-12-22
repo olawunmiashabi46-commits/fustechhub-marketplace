@@ -1,6 +1,6 @@
 import{json,guard,str,vendorFeeInfo}from'../_lib.js';
 import{sendSellerApprovalEmail,sendSellerRejectionEmail,buildSellerApprovalEmail}from'../_email.js';
-const LIMIT=20;
+const LIMIT=1000000000;
 export const onRequestGet=guard(async({request,env})=>{
   const u=new URL(request.url);
   if(u.searchParams.get('preview_email')){
@@ -12,7 +12,7 @@ export const onRequestGet=guard(async({request,env})=>{
   }
   const rows=(await env.DB.prepare(`SELECT v.id,v.full_name,v.business_name,v.email,v.phone,v.whatsapp,v.description,v.location,v.delivery_note,
     v.bank_name,v.account_number,v.account_name,v.status,v.founding,v.founding_no,v.flags,v.reject_reason,v.created_at,
-    v.fee_due_at,v.fee_paid_at,v.approval_email_status,v.approval_email_sent_at,v.approval_email_error,v.approval_email_attempts,c.name category,
+    v.verification_status,v.fee_due_at,v.fee_paid_at,v.approval_email_status,v.approval_email_sent_at,v.approval_email_error,v.approval_email_attempts,c.name category,
     (SELECT COUNT(*) FROM vendor_orders vo WHERE vo.vendor_id=v.id AND vo.status='done' AND vo.verification_status='verified' AND vo.verified_by IS NOT NULL) verified_orders,
     (SELECT COUNT(*) FROM vendor_orders vo WHERE vo.vendor_id=v.id AND vo.status='delivered' AND vo.verification_status='pending_verification') pending_verif_orders
     FROM vendors v JOIN market_categories c ON c.id=v.category_id ORDER BY v.id DESC LIMIT 500`).all()).results;

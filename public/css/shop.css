@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;background:#FAF9FC;color:#0B2545;font-family:"Red Hat Text",sans-serif;padding-bottom:70px}
+h1,h2,header b{font-family:"Instrument Sans",sans-serif}a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;background:#0E1726;color:#fff;padding:16px}header span a{margin-left:12px}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-around;background:#fff;border-top:1px solid #ddd;padding:14px 4px;font-size:14px}
+nav a.on{color:#295BFF;font-weight:600}main,footer{max-width:1000px;margin:auto;padding:16px}footer{font-size:13px;display:flex;gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.card{background:#fff;border:1px solid #e3e2e5;border-radius:12px;overflow:hidden;display:block}
+.card div{padding:10px}img,.ph{width:100%;aspect-ratio:1;object-fit:cover;background:#E7F2FF;display:block}.price{color:#295BFF;font-weight:600}
+input,select{width:100%;padding:12px;border:1px solid #c4c6cf;border-radius:8px;margin:0 0 8px;font:inherit}
+button,.btn{background:#295BFF;color:#fff;border:0;border-radius:8px;padding:12px 16px;font:inherit;font-weight:600;cursor:pointer;margin:4px 4px 4px 0}button:disabled{opacity:.5}
+.hero{background:#0E1726;color:#fff;border-radius:16px;padding:20px}.detail{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+#msg:not(:empty){position:fixed;bottom:70px;left:16px;right:16px;background:#0E1726;color:#fff;padding:12px;border-radius:8px}
+@media(min-width:768px){body{padding:0}nav{position:static;justify-content:center;gap:40px}}
+.hero{background:linear-gradient(160deg,#0E1726,#1E46D2)}.hero input{color:#0B2545}
+.chip{display:inline-block;background:#E7F2FF;border-radius:99px;padding:3px 10px;font-size:12px;margin:0 4px 4px 0}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:8px}.chips button{flex:none;background:#fff;color:#0B2545;border:1px solid #c4c6cf;border-radius:99px;padding:8px 14px}.chips button.on{background:#295BFF;color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px}.tiles button{background:#E7F2FF;color:#0B2545;margin:0;min-height:72px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.buybar{position:sticky;bottom:54px;display:flex;justify-content:space-between;align-items:center;background:#fff;border-top:1px solid #ddd;padding:10px}
+@media(min-width:768px){.buybar{bottom:0}}

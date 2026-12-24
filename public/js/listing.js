@@ -10,7 +10,7 @@ kinds.forEach(k=>{const f=forms[k];all('img',f).forEach(i=>i.remove());fields(f)
   all('button',f).forEach(b=>{if(b.type!=='submit')b.remove()});
   const file=f.querySelector('input[type=file]');file.multiple=true;file.accept='image/jpeg,image/png,image/webp';file.removeAttribute('class');file.parentElement.classList.remove('hidden');
   const hint=document.createElement('p');hint.className='text-sm';hint.textContent='Choose up to 5 photos, 1 MB each. The first is the main photo.';file.after(hint)});
-const show=k=>kinds.forEach(x=>{forms[x].style.display=x===k?'block':'none';if(tabs[x])tabs[x].className=x===k?on:off});
+const show=k=>kinds.forEach(x=>{forms[x].hidden=x!==k;forms[x].style.display=x===k?'block':'none';const badge=document.getElementById('active-type-badge');if(badge&&x===k)badge.textContent={physical:'Physical Product',digital:'Digital Product',course:'Online Course'}[k];if(tabs[x])tabs[x].className=x===k?on:off});
 kinds.forEach(k=>tabs[k]?.addEventListener('click',()=>show(k)));
 async function api(url,method='GET',body){const file=body instanceof FormData;const r=await fetch(url,{method,headers:body&&!file?{'Content-Type':'application/json'}:{},body:file?body:body&&JSON.stringify(body)});const d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.error||'Something went wrong. Try again.');return d}
 let me,item,cats;

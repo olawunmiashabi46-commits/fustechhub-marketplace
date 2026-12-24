@@ -512,56 +512,7 @@ Module 3: Campus App Project</textarea>
     </footer>
   </div>
 
-  <script>
-    (function () {
-      let activeType = 'physical';
-      try {
-        const params = new URLSearchParams(window.location.search);
-        const t = params.get('type');
-        if (t === 'physical' || t === 'digital' || t === 'course') activeType = t;
-      } catch (e) {}
-
-      const typeNames = { physical: 'Physical Product', digital: 'Digital Product', course: 'Online Course' };
-
-      function setType(type) {
-        activeType = type;
-        document.getElementById('active-type-badge').textContent = typeNames[type];
-        ['physical', 'digital', 'course'].forEach(function (t) {
-          const form = document.getElementById('form-' + t);
-          if (t === type) form.removeAttribute('hidden');
-          else form.setAttribute('hidden', '');
-        });
-        document.querySelectorAll('.type-card').forEach(function (btn) {
-          const isAct = btn.getAttribute('data-type') === type;
-          btn.setAttribute('aria-selected', String(isAct));
-          btn.className = isAct
-            ? 'type-card rounded-2xl bg-light-surface-container-lowest border-2 border-electric-blue p-gutter-md text-left flex flex-col gap-gutter-xs transition-colors duration-state-change'
-            : 'type-card rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-left flex flex-col gap-gutter-xs transition-colors duration-state-change';
-        });
-      }
-
-      document.querySelectorAll('.type-card').forEach(function (btn) {
-        btn.addEventListener('click', function () { setType(btn.getAttribute('data-type')); });
-      });
-
-      document.querySelectorAll('.listing-form').forEach(function (form) {
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          document.getElementById('success-title').textContent = typeNames[activeType] + ' Published Successfully';
-          document.getElementById('submit-success').removeAttribute('hidden');
-        });
-      });
-
-      document.querySelectorAll('.draft-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          document.getElementById('success-title').textContent = typeNames[activeType] + ' Saved as Draft';
-          document.getElementById('submit-success').removeAttribute('hidden');
-        });
-      });
-
-      setType(activeType);
-    })();
-  </script>
+  
 
 
 <script src="/js/listing.js"></script></body></html>

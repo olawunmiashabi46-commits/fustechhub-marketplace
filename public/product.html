@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="en"><head><script src="/js/img.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listing Details — FUSTECHHub Marketplace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sky-tint': '#E7F2FF',
+        'sky-bright': '#38BDF8',
+        'navy-deep': '#0B2545',
+        'hero-top': '#0E1726',
+        'hero-bottom': '#1E46D2',
+        'electric-blue': '#295BFF',
+        'electric-blue-hover': '#1E4AE6',
+        'glass-surface': '#263B6B',
+        'glass-border': '#4B679E',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#0B2545',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#193151',
+        'light-on-primary-container': '#EBF1FF',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCE5FF',
+        'light-on-secondary-container': '#003351',
+        'light-tertiary': '#004B73',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E7F2FF',
+        'light-on-tertiary-container': '#001D31',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#0B2545',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#93CCFF',
+        'dark-primary': '#93CCFF',
+        'dark-on-primary': '#003351',
+        'dark-primary-container': '#0B2545',
+        'dark-on-primary-container': '#EBF1FF',
+        'dark-secondary': '#54B3F8',
+        'dark-on-secondary': '#001D31',
+        'dark-secondary-container': '#004B73',
+        'dark-on-secondary-container': '#CCE5FF',
+        'dark-tertiary': '#B1C7F0',
+        'dark-on-tertiary': '#193151',
+        'dark-tertiary-container': '#314769',
+        'dark-on-tertiary-container': '#EBF1FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D131F',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121824',
+        'dark-surface-dim': '#0D131F',
+        'dark-surface-bright': '#293244',
+        'dark-surface-container-lowest': '#0A0F1A',
+        'dark-surface-container-low': '#161E2E',
+        'dark-surface-container': '#1C2538',
+        'dark-surface-container-high': '#242F45',
+        'dark-surface-container-highest': '#2E3A54',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#314769',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#314769',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#1B1B1E',
+        'dark-inverse-primary': '#0B2545',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '32px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Standalone Marketplace Header -->
+    <header class="sticky top-0 z-30 bg-hero-top border-b border-glass-border/30">
+      <div class="max-w-7xl mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <a href="../marketplace-homepage/MarketplaceHomepage.html" class="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-bright rounded-sm">
+            <div class="w-9 h-9 rounded-lg bg-electric-blue flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px] text-light-on-primary" aria-hidden="true">hub</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-tight">FUSTECHHub</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-sky-bright leading-tight">Marketplace</span>
+            </div>
+          </a>
+
+          <a href="../../uploads/fustechhub_pwa_app_navigation_desktop-fb3e97.html" class="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-glass-surface/70 border border-glass-border/70 px-3 py-1.5 font-label text-label-md text-light-on-primary hover:bg-glass-surface transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Back to FUSTECHHub</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <nav aria-label="Marketplace navigation" class="hidden md:flex items-center gap-1 mr-1">
+            <a href="../marketplace-homepage/MarketplaceHomepage.html" class="rounded-md px-3 py-1.5 text-light-on-primary-container hover:text-light-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Home</span>
+            </a>
+            <a href="../category-browse/CategoryBrowse.html" class="rounded-md px-3 py-1.5 text-light-on-primary-container hover:text-light-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Categories</span>
+            </a>
+          </nav>
+
+          <button type="button" aria-label="Saved wishlist items" class="relative w-10 h-10 rounded-full bg-glass-surface/70 border border-glass-border/70 text-light-on-primary flex items-center justify-center hover:bg-glass-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+            <span class="absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-electric-blue text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+          </button>
+
+          <a href="../marketplace-homepage/MarketplaceHomepage.html" aria-label="Account profile" class="w-10 h-10 rounded-full bg-glass-surface/70 border border-glass-border/70 text-light-on-primary flex items-center justify-center hover:bg-glass-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-7xl mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-gutter-lg flex flex-col gap-gutter-lg"><p>Loading…</p></main>
+
+    <!-- Footer -->
+    <footer class="bg-hero-top text-light-on-primary border-t border-glass-border/30 mt-gutter-lg">
+      <div class="max-w-7xl mx-auto px-page-margin-mobile lg:px-page-margin-desktop py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-electric-blue flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-light-on-primary" aria-hidden="true">hub</span>
+          </div>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary">FUSTECHHub Marketplace</span>
+        </div>
+        <a href="../../uploads/fustechhub_pwa_app_navigation_desktop-fb3e97.html" class="inline-flex items-center gap-1.5 rounded-full bg-glass-surface/70 border border-glass-border/70 px-gutter-md py-gutter-xs font-label text-label-md text-light-on-primary hover:bg-glass-surface">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to FUSTECHHub</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  
+
+
+<script src="/js/product.js"></script></body></html>

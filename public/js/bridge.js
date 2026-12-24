@@ -16,7 +16,7 @@ let products=[],failed=false;try{const r=await fetch('/api/products');if(!r.ok)t
 products.sort((a,b)=>b.created_at-a.created_at);
 const sample=document.querySelector('article'),cls=(q,d)=>sample?.querySelector(q)?.className||d;
 const el=(tag,className,text)=>{const e=document.createElement(tag);e.className=className;if(text)e.textContent=text;return e};
-const card=p=>{const a=el('a',(sample?.className||'rounded-xl border p-3')+' block');a.href='/app.html#/product/'+encodeURIComponent(p.id);
+const card=p=>{const a=el('a',(sample?.className||'rounded-xl border p-3')+' block');a.href='/product?id='+encodeURIComponent(p.id);
   const box=el('div','rounded-md overflow-hidden aspect-square bg-light-surface-container-low');
   if(p.image_key){const i=el('img','w-full h-full object-cover');i.src='/api/images/'+encodeURIComponent(p.image_key);i.alt=p.name;box.append(i)}
   a.append(box,el('h3',cls('h3','font-headline font-bold'),p.name),el('p','font-bold text-electric-blue','₦'+Number(p.price).toLocaleString('en-NG')),el('p','text-sm',p.seller_name+(p.status==='available'?'':' · Sold out')));return a};

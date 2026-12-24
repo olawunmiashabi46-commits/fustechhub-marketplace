@@ -6,7 +6,7 @@ const say=t=>{$('#msg').textContent=t;setTimeout(()=>$('#msg').textContent='',40
 const pic=p=>p.image_key?`<img src="/api/images/${encodeURIComponent(p.image_key)}" alt="${esc(p.name)}">`:'<div class="ph"></div>';
 const vtype=p=>p.seller_kind==='business'?'Business':p.seller_type==='vendor'?'Student':'FUSTECHHub';
 const chip=t=>`<span class="chip">${esc(t)}</span>`;
-const grid=l=>l.length?`<div class="grid">${l.map(p=>`<a class="card" href="#/product/${esc(p.id)}">${pic(p)}<div>${chip(vtype(p))}<br><b>${esc(p.name)}</b><br><small>${esc(p.seller_name)}</small><br><span class="price">${naira(p.price)}</span> ${p.was?`<s>${naira(p.was)}</s>`:''}<br><small>${p.status==='available'?'Available':'Sold out'}</small></div></a>`).join('')}</div>`:'<p>No matching listings. <a class="price" href="#/shop">Browse products</a></p>';
+const grid=l=>l.length?`<div class="grid">${l.map(p=>`<a class="card" href="/product?id=${esc(p.id)}">${pic(p)}<div>${chip(vtype(p))}<br><b>${esc(p.name)}</b><br><small>${esc(p.seller_name)}</small><br><span class="price">${naira(p.price)}</span> ${p.was?`<s>${naira(p.was)}</s>`:''}<br><small>${p.status==='available'?'Available':'Sold out'}</small></div></a>`).join('')}</div>`:'<p>No matching listings. <a class="price" href="#/shop">Browse products</a></p>';
 const section=(t,l)=>l.length?`<div class="row"><h2>${t}</h2><a class="price" href="#/shop">See all</a></div>${grid(l.slice(0,4))}`:'';
 const chips=(key,l)=>`<div class="chips">${l.map(([v,n])=>`<button class="${(f[key]||'')===v?'on':''}" data-f="${key}" data-v="${esc(v)}">${esc(n)}</button>`).join('')}</div>`;
 const cats=()=>[...new Map(products.map(p=>[p.category_slug,p.category]))];

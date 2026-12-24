@@ -23,6 +23,7 @@ const [v,l,b,c]=await Promise.all(['/api/admin-vendors','/api/admin-listings?sta
 document.addEventListener('submit',e=>{e.preventDefault();const form=e.target,d=Object.fromEntries(new FormData(form));run(async()=>{if(form.id==='login')await api('/api/auth/login','POST',d);else{await api('/api/admin-business','POST',d);tab='vendors';status='pending';say('Account created. Review it, then approve.')}await load()})});
 document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;list()}if(e.target.id==='status'){status=e.target.value;list()}if(e.target.id==='kind'){kind=e.target.value;list()}});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;run(async()=>{
+if(d.tab==='listings'){location.href='/admin/moderation';return}
 if(d.tab){tab=d.tab;q=status=kind='';view()}else if('logout'in d){await api('/api/auth/logout','POST',{});login()}
 else if(d.action){let reason;if(['reject','remove'].includes(d.action)){reason=prompt('Reason (the vendor will see it)');if(!reason)return}else if(d.action==='suspend'&&!confirm('Suspend this vendor?'))return;
 if(d.action.includes('verif'))await api('/api/market-admin','POST',{section:'sellers',id:+d.id,action:d.action});else await api(d.kind==='v'?'/api/admin-vendors':'/api/admin-listings','PUT',{id:+d.id,action:d.action,reason});await load();say('Done.')}})});
